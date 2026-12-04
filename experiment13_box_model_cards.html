@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 25-26: CSS Box Model & Product/Service Cards</title>
+    <style>
+        /* Universal box-sizing: border-box ensures padding & border stay inside declared width/height */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 30px;
+            color: #1e293b;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .catalogue-wrapper {
+            text-align: center;
+        }
+
+        /* Product Card demonstrating Margin, Border, Padding, Background, Width, Height */
+        .product-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 280px;
+            height: 360px;
+            margin: 15px;
+            padding: 20px;
+            border: 2px solid #cbd5e1;
+            border-radius: 10px;
+            background-color: #ffffff;
+            text-align: left;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-banner {
+            width: 100%;
+            height: 110px;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #ffffff;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .product-card h2 {
+            font-size: 18px;
+            margin: 0 0 10px 0;
+        }
+
+        .product-card p {
+            font-size: 14px;
+            color: #475569;
+            margin: 0 0 15px 0;
+            line-height: 1.5;
+        }
+
+        .price-tag {
+            display: inline-block;
+            background-color: #ecfdf5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Product & Service Catalogue (CSS Box Model)</h1>
+
+    <div class="catalogue-wrapper">
+        <div class="product-card">
+            <div class="product-banner">Web Design Package</div>
+            <h2>Responsive Portfolio Site</h2>
+            <p>Custom HTML5 & CSS3 multi-page website built with strict border-box sizing and clean typography.</p>
+            <span class="price-tag">₹4,999</span>
+        </div>
+
+        <div class="product-card">
+            <div class="product-banner" style="background: linear-gradient(135deg, #059669, #047857);">Cloud Hosting</div>
+            <h2>Student Developer Plan</h2>
+            <p>Fast SSD web hosting with free SSL certificate, custom domain support, and automated backups.</p>
+            <span class="price-tag">₹999 / yr</span>
+        </div>
+
+        <div class="product-card">
+            <div class="product-banner" style="background: linear-gradient(135deg, #7c3aed, #5b21b6);">UI/UX Audit</div>
+            <h2>Accessibility & SEO Check</h2>
+            <p>Complete WCAG accessibility audit, semantic structure review, and page speed optimization report.</p>
+            <span class="price-tag">₹2,499</span>
+        </div>
+    </div>
+</body>
+</html>

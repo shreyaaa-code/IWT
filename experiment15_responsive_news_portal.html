@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 29-30: Responsive News Portal (Media Queries & Relative Units)</title>
+    <style>
+        /* Base Mobile-First Styles using Relative Units (rem, em, %, vw) */
+        html {
+            font-size: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e293b;
+            color: #ffffff;
+            padding: 1.5rem 5vw;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.75rem;
+            margin: 0 0 0.4rem 0;
+        }
+
+        nav {
+            background-color: #334155;
+            padding: 0.75rem 5vw;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: #f8fafc;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 0.95rem;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 1.5rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .news-main {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .news-card {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.5rem;
+            padding: 1.25rem;
+        }
+
+        .news-card h2 {
+            font-size: 1.3rem;
+            margin-top: 0;
+        }
+
+        .sidebar {
+            background-color: #e2e8f0;
+            padding: 1.25rem;
+            border-radius: 0.5rem;
+        }
+
+        /* Tablet Breakpoint (min-width: 768px) */
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 2.25rem;
+            }
+            nav {
+                flex-direction: row;
+                justify-content: center;
+                gap: 2rem;
+            }
+            .news-main {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            .news-card {
+                flex: 1 1 45%;
+            }
+        }
+
+        /* Desktop Breakpoint (min-width: 1024px) */
+        @media (min-width: 1024px) {
+            .container {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            .news-main {
+                flex: 3;
+            }
+            .sidebar {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Daily Campus Chronicle</h1>
+        <p>Responsive News Portal — Mobile, Tablet & Desktop Layouts</p>
+    </header>
+
+    <nav>
+        <a href="#top">Top Stories</a>
+        <a href="#tech">Technology</a>
+        <a href="#campus">Campus Life</a>
+        <a href="#sports">Sports</a>
+    </nav>
+
+    <div class="container">
+        <main class="news-main">
+            <article class="news-card">
+                <h2>University Launches New AI & Web Tech Innovation Lab</h2>
+                <p>Students across all engineering batches now have 24/7 access to high-speed cloud workstations and modern web development toolkits.</p>
+            </article>
+
+            <article class="news-card">
+                <h2>Annual National Hackathon Registrations Cross 1,500</h2>
+                <p>Teams from 40 universities will compete in a 36-hour sprint focused on accessible web applications and sustainable technology.</p>
+            </article>
+
+            <article class="news-card">
+                <h2>Responsive Web Design Workshop Concludes</h2>
+                <p>First-year CSE students demonstrated mobile-first layouts built using relative units (rem, em, vw) and CSS media queries.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Trending Bulletins</h3>
+            <ul>
+                <li>Semester Practical Exam Schedule Released</li>
+                <li>Library Extended Hours During Finals</li>
+                <li>Tech Club Guest Talk This Friday</li>
+            </ul>
+        </aside>
+    </div>
+</body>
+</html>

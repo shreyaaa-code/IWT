@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 39-40: Debugged & Validated College Website</title>
+    <style>
+        /* Fixed CSS syntax errors, missing semicolons, and alignment issues */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #222222;
+            background-color: #f8f9fa;
+        }
+        header {
+            background-color: #1b365d;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 15px;
+        }
+        nav {
+            background-color: #2c5282;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 12px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 960px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+        .card-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .info-card {
+            flex: 1 1 280px;
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            padding: 20px;
+        }
+        footer {
+            background-color: #1b365d;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!--
+        DEBUGGING LOG (Lab 39-40):
+        1. Added missing <!DOCTYPE html> and lang="en" attribute.
+        2. Fixed broken anchor links (href="#departments" and href="#admissions" now match section IDs).
+        3. Closed unclosed <p> and <div> tags that caused layout misalignment.
+        4. Fixed invalid CSS property 'align: center' -> 'text-align: center' and added missing semicolons.
+        5. Replaced fixed pixel widths with flex layout so cards align cleanly without overflow.
+    -->
+    <header>
+        <h1>National Institute of Engineering &amp; Technology</h1>
+        <p>Validated &amp; Properly Aligned College Portal</p>
+    </header>
+
+    <nav>
+        <a href="#about">About College</a>
+        <a href="#departments">Departments</a>
+        <a href="#admissions">Admissions</a>
+    </nav>
+
+    <main>
+        <section id="about" class="info-card" style="margin-bottom: 20px;">
+            <h2>About the Institution</h2>
+            <p>All HTML5 elements are properly nested and validated, and navigation links correctly scroll to their target sections.</p>
+        </section>
+
+        <section id="departments">
+            <h2>Academic Departments</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <h3>Computer Science</h3>
+                    <p>Focuses on software engineering, web technologies, and artificial intelligence.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Electronics &amp; Comm.</h3>
+                    <p>Covers embedded systems, VLSI design, and communication networks.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Mechanical Engg.</h3>
+                    <p>Specializes in robotics, thermodynamics, and manufacturing systems.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="admissions" class="info-card" style="margin-top: 20px;">
+            <h2>Admissions 2026</h2>
+            <p>Applications are open for B.E. and B.Tech programs. Contact admissions@institute.edu for details.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 National Institute of Engineering &amp; Technology. Validated HTML5 &amp; CSS3.</p>
+    </footer>
+</body>
+</html>

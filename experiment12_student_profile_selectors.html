@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 23-24: Student Profile - Selectors, Specificity & Inheritance</title>
+    <style>
+        /* Inheritance: color and font-family inherit down to children */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2937;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Element Selector (Specificity: 0,0,1) */
+        h1 {
+            color: #4b5563;
+        }
+
+        /* Class Selector (Specificity: 0,1,0) - Overrides Element Selector */
+        .profile-title {
+            color: #1d4ed8;
+            margin-bottom: 5px;
+        }
+
+        /* ID Selector (Specificity: 1,0,0) - Overrides Class & Element Selectors */
+        #main-heading {
+            color: #0f172a;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 8px;
+        }
+
+        /* Attribute Selectors */
+        a[target="_blank"] {
+            color: #059669;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        input[type="text"] {
+            padding: 8px;
+            border: 1px solid #9ca3af;
+            border-radius: 4px;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        /* Descendant Combinator (space) */
+        .profile-card p {
+            line-height: 1.6;
+        }
+
+        /* Child Combinator (>) */
+        .profile-card > header {
+            background-color: #eff6ff;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        /* Adjacent Sibling Combinator (+) */
+        h2 + p {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        /* General Sibling Combinator (~) */
+        .badge-label ~ span {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            margin-right: 6px;
+        }
+
+        .profile-card {
+            max-width: 700px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+<body>
+    <article class="profile-card">
+        <header>
+            <!-- Demonstrates Specificity: ID (#main-heading) wins over Class (.profile-title) and Element (h1) -->
+            <h1 id="main-heading" class="profile-title">Bhumika Grover — Student Profile</h1>
+            <p>B.E. Computer Science & Engineering | Chitkara University</p>
+        </header>
+
+        <section>
+            <h2>Academic Overview</h2>
+            <p>This paragraph is styled with the adjacent sibling selector (h2 + p).</p>
+            <p>This paragraph inherits font-family and text color from the body element.</p>
+
+            <div>
+                <strong class="badge-label">Core Skills:</strong>
+                <span>HTML5</span>
+                <span>CSS3 Selectors</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+            </div>
+        </section>
+
+        <section style="margin-top: 20px;">
+            <h2>Connect & Quick Note</h2>
+            <p>View portfolio: <a href="https://github.com" target="_blank">GitHub Profile (Attribute Selector)</a></p>
+            <label for="note">Leave a message:</label><br>
+            <input type="text" id="note" placeholder="Styled via input[type='text']">
+        </section>
+    </article>
+</body>
+</html>

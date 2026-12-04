@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 31-32: Pseudo-classes and Pseudo-elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #222;
+        }
+        h1 {
+            color: #1a237e;
+        }
+        /* Pseudo-element ::after on heading */
+        h1::after {
+            content: " [CSS3 Demo]";
+            font-size: 0.6em;
+            color: #d32f2f;
+        }
+        /* Pseudo-element ::before on note box */
+        .note-box {
+            background: #e8eaf6;
+            padding: 15px;
+            border-left: 4px solid #3f51b5;
+            margin: 15px 0;
+        }
+        .note-box::before {
+            content: "NOTE: ";
+            font-weight: bold;
+            color: #1a237e;
+        }
+        /* Pseudo-element ::first-letter */
+        p.intro::first-letter {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #3f51b5;
+        }
+        /* Pseudo-classes for Links (:link, :visited, :hover, :active) */
+        .nav-links a:link {
+            color: #0d47a1;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .nav-links a:visited {
+            color: #4a148c;
+        }
+        .nav-links a:hover {
+            color: #d32f2f;
+            text-decoration: underline;
+        }
+        .nav-links a:active {
+            color: #1b5e20;
+        }
+        /* Structural Pseudo-classes (:first-child, :last-child, :nth-child) */
+        ul.styled-list {
+            list-style: none;
+            padding: 0;
+            max-width: 450px;
+        }
+        ul.styled-list li {
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            margin-bottom: 5px;
+            background-color: #ffffff;
+        }
+        ul.styled-list li:first-child {
+            border-top-left-radius: 6px;
+            border-top-right-radius: 6px;
+            font-weight: bold;
+        }
+        ul.styled-list li:last-child {
+            border-bottom-left-radius: 6px;
+            border-bottom-right-radius: 6px;
+        }
+        ul.styled-list li:nth-child(even) {
+            background-color: #f1f8e9;
+        }
+        ul.styled-list li::before {
+            content: "✔ ";
+            color: #2e7d32;
+        }
+        /* Form Pseudo-classes (:focus, :checked) */
+        input[type="text"] {
+            padding: 8px;
+            border: 1px solid #888;
+            outline: none;
+        }
+        input[type="text"]:focus {
+            border-color: #1a237e;
+            background-color: #e8eaf6;
+        }
+        input[type="checkbox"]:checked + label {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Interactive Web Styling</h1>
+
+    <div class="nav-links">
+        <a href="#section1">Overview</a>
+        <a href="#section2">Features</a>
+        <a href="#section3">Form Demo</a>
+    </div>
+
+    <p class="intro">This webpage demonstrates how CSS pseudo-classes target element states and how pseudo-elements insert decorative content without modifying HTML markup.</p>
+
+    <div class="note-box">
+        Decorative icons and prefixes above are generated purely using CSS ::before and ::after.
+    </div>
+
+    <h3>Course Modules (:nth-child &amp; ::before)</h3>
+    <ul class="styled-list">
+        <li>HTML5 Semantic Structure</li>
+        <li>CSS3 Box Model &amp; Flexbox</li>
+        <li>Pseudo-classes &amp; Pseudo-elements</li>
+        <li>Responsive Web Design</li>
+    </ul>
+
+    <h3>Interactive Form (:focus &amp; :checked)</h3>
+    <form>
+        <p>
+            <label for="studentName">Student Name:</label><br>
+            <input type="text" id="studentName" placeholder="Click to see :focus effect">
+        </p>
+        <p>
+            <input type="checkbox" id="agree">
+            <label for="agree">I agree to the lab guidelines (check to highlight)</label>
+        </p>
+    </form>
+</body>
+</html>

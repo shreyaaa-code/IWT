@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 21-22: Inline, Internal, and External CSS</title>
+    <!-- Demonstrating External CSS via Data URI (self-contained single-file simulation of external stylesheet) -->
+    <link rel="stylesheet" href="data:text/css;charset=utf-8,.external-box%20%7B%0A%20%20%20%20background-color%3A%20%23eef6ff%3B%0A%20%20%20%20border-left%3A%205px%20solid%20%231d4ed8%3B%0A%20%20%20%20padding%3A%201rem%3B%0A%20%20%20%20margin-top%3A%201rem%3B%0A%20%20%20%20font-style%3A%20italic%3B%0A%7D">
+    <!-- Internal CSS -->
+    <style>
+        /* Universal & Element Selectors */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: rgb(30, 41, 59);
+            background-color: #f8fafc;
+            margin: 2rem;
+        }
+        h1 {
+            font-size: 2.2rem;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #0f172a;
+            border-bottom: 2px solid #cbd5e1;
+            padding-bottom: 10px;
+        }
+        /* Class Selector */
+        .intro-text {
+            font-size: 1.1em;
+            font-weight: 500;
+            color: hsl(215, 25%, 35%);
+            text-align: justify;
+        }
+        /* ID Selector */
+        #typography-demo {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .highlight-word {
+            color: #dc2626;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Styling & Typography Showcase</h1>
+
+    <p class="intro-text">
+        This webpage demonstrates <span class="highlight-word">internal</span>, 
+        <span class="highlight-word">inline</span>, and <span class="highlight-word">external</span> CSS 
+        along with CSS selectors, color formats (HEX, RGB, HSL), units (px, rem, em), and text styling.
+    </p>
+
+    <!-- Inline CSS Demonstration -->
+    <div style="background-color: #fef3c7; border: 2px dashed #d97706; padding: 15px; margin-top: 15px; color: #92400e; font-weight: bold;">
+        Inline CSS Block: Styled directly using the HTML <code>style</code> attribute with HEX colors and pixel padding.
+    </div>
+
+    <!-- External CSS Demonstration -->
+    <div class="external-box">
+        External CSS Block: Styled via a linked stylesheet (<code>&lt;link rel="stylesheet"&gt;</code>) demonstrating external style rules.
+    </div>
+
+    <!-- Internal CSS & Typography Demonstration -->
+    <section id="typography-demo">
+        <h2>Basic Text Styling & Units</h2>
+        <p style="text-indent: 30px; word-spacing: 3px;">
+            Typography properties like <code>font-family</code>, <code>line-height</code>, <code>letter-spacing</code>, 
+            <code>text-transform</code>, and <code>text-indent</code> improve readability across devices.
+        </p>
+    </section>
+</body>
+</html>

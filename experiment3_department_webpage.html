@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 5-6: Department Web Page Layout</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #000000;
+    }
+    header {
+      border-bottom: 2px solid #000000;
+      padding: 25px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 28px;
+    }
+    header p {
+      margin: 0;
+      font-size: 16px;
+    }
+    nav {
+      border-bottom: 1px solid #000000;
+      padding: 12px;
+      text-align: center;
+      background-color: #fcfcfc;
+    }
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      float: left;
+      width: 70%;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+    section h2 {
+      margin-top: 0;
+      border-bottom: 1px solid #cccccc;
+      padding-bottom: 8px;
+    }
+    section p {
+      line-height: 1.6;
+      text-align: justify;
+    }
+    aside {
+      float: right;
+      width: 30%;
+      padding: 30px;
+      box-sizing: border-box;
+      border-left: 1px solid #000000;
+      background-color: #fcfcfc;
+      min-height: 400px;
+    }
+    aside h3 {
+      margin-top: 0;
+      border-bottom: 1px solid #cccccc;
+      padding-bottom: 8px;
+    }
+    aside ul {
+      padding-left: 20px;
+    }
+    aside li {
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    footer {
+      clear: both;
+      border-top: 2px solid #000000;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Element -->
+  <header>
+    <h1>Department of Computer Science &amp; Engineering</h1>
+    <p>Institute of Technology and Advanced Research Studies</p>
+  </header>
+  <!-- Navigation Element -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#courses">Programs</a>
+    <a href="#faculty">Faculty</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <!-- Main Content Section Element -->
+  <section>
+    <h2>Welcome to the Department Portal</h2>
+    <p>The Department of Computer Science &amp; Engineering is committed to delivering excellence in teaching, research, and student development. Our academic curriculum is designed to bridge the gap between theoretical knowledge and industrial applications, equipping students with essential competencies required in today's fast-evolving technological landscape.</p>
+    <h2>Vision &amp; Mission</h2>
+    <p><strong>Vision:</strong> To emerge as a globally recognized center of excellence in computer science education and cutting-edge research, fostering innovation and leadership.</p>
+    <p><strong>Mission:</strong> To provide a robust learning environment supported by modern infrastructure, experienced faculty, and strong industry linkages, empowering graduates to solve complex real-world problems ethically and efficiently.</p>
+    <h2>Key Laboratory Facilities</h2>
+    <p>The department houses state-of-the-art computational laboratories equipped with high-performance systems, licensed software platforms, and high-speed internet connectivity to facilitate practical learning in web technologies, database management systems, artificial intelligence, and software engineering.</p>
+  </section>
+  <!-- Sidebar / Aside Element -->
+  <aside>
+    <h3>Latest Announcements</h3>
+    <ul>
+      <li><strong>15 Oct:</strong> Practical File Submission deadline for Introduction to Web Technologies.</li>
+      <li><strong>20 Oct:</strong> Mid-Term Laboratory Practical Evaluations timetable released.</li>
+      <li><strong>25 Oct:</strong> National Level Technical Symposium and Coding Hackathon registration open.</li>
+      <li><strong>30 Oct:</strong> Guest Lecture on Modern Full-Stack Development Frameworks.</li>
+    </ul>
+    <h3>Quick Contacts</h3>
+    <p><strong>HOD Office:</strong> Block-A, Room 204<br>
+    <strong>Email:</strong> cse.department@institute.edu<br>
+    <strong>Phone:</strong> +91-11-23456789</p>
+  </aside>
+  <!-- Footer Element -->
+  <footer>
+    <p>&copy; 2026 Department of Computer Science &amp; Engineering. All Rights Reserved. | Designed for Web Technologies Laboratory.</p>
+  </footer>
+</body>
+</html>

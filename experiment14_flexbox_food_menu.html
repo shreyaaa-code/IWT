@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 27-28: Responsive Food Menu using CSS Flexbox</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fffbeb;
+            color: #292524;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Flex Header demonstrating justify-content and align-items */
+        .menu-header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            background-color: #b45309;
+            color: #ffffff;
+            padding: 18px 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .menu-header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        /* Flex Container demonstrating flex-wrap, gap, justify-content */
+        .menu-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* Flex Items demonstrating flex-grow, flex-shrink, flex-basis, and order */
+        .food-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1 1 260px;
+            max-width: 340px;
+            background-color: #ffffff;
+            border: 1px solid #fde68a;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Using CSS order property to highlight Chef's Special first */
+        .featured-item {
+            order: -1;
+            border: 2px solid #d97706;
+            background-color: #fef3c7;
+        }
+
+        .food-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .food-top h2 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #b45309;
+            font-size: 17px;
+        }
+
+        .tag {
+            align-self: flex-start;
+            background-color: #d97706;
+            color: #ffffff;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header class="menu-header">
+        <h1>Campus Cafe — Digital Food Menu</h1>
+        <span>Open Daily: 8:00 AM – 9:00 PM</span>
+    </header>
+
+    <main class="menu-grid">
+        <article class="food-card">
+            <div>
+                <div class="food-top">
+                    <h2>Paneer Tikka Wrap</h2>
+                    <span class="price">₹120</span>
+                </div>
+                <p>Grilled spiced cottage cheese, crunchy peppers, and mint chutney wrapped in whole wheat flatbread.</p>
+            </div>
+            <span class="tag">Vegetarian</span>
+        </article>
+
+        <!-- Appears first on screen via CSS order: -1 -->
+        <article class="food-card featured-item">
+            <div>
+                <div class="food-top">
+                    <h2>Chef's Special Thali</h2>
+                    <span class="price">₹180</span>
+                </div>
+                <p>Complete meal featuring dal makhani, seasonal veg, jeera rice, 2 rotis, raita, and gulab jamun.</p>
+            </div>
+            <span class="tag">Chef's Special (order: -1)</span>
+        </article>
+
+        <article class="food-card">
+            <div>
+                <div class="food-top">
+                    <h2>Masala Cold Coffee</h2>
+                    <span class="price">₹85</span>
+                </div>
+                <p>Chilled espresso blended with creamy milk, cocoa powder, and a hint of roasted cinnamon.</p>
+            </div>
+            <span class="tag">Beverage</span>
+        </article>
+
+        <article class="food-card">
+            <div>
+                <div class="food-top">
+                    <h2>Veggie Cheese Sandwich</h2>
+                    <span class="price">₹95</span>
+                </div>
+                <p>Triple-layered toasted sandwich stuffed with sweet corn, tomatoes, cucumbers, and melted cheddar.</p>
+            </div>
+            <span class="tag">Quick Bite</span>
+        </article>
+    </main>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 7-8: Course Information Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #ffffff;
+      color: #000000;
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    nav {
+      text-align: center;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    h2 {
+      border-bottom: 1px solid #000000;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      margin-bottom: 20px;
+    }
+    th, td {
+      border: 1px solid #000000;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header & Navigation Links -->
+  <header>
+    <h1>Academic Course Information Portal</h1>
+    <p>Department of Computer Science &amp; Engineering</p>
+  </header>
+  <nav>
+    <a href="#syllabus">Course Syllabus</a>
+    <a href="#structure">Degree Structure</a>
+    <a href="#timetable">Class Timetable</a>
+  </nav>
+  <!-- Section with Unordered & Nested Lists -->
+  <h2 id="syllabus">1. Curriculum &amp; Nested Syllabus</h2>
+  <p>The academic curriculum is structured across multiple semesters, integrating both theoretical concepts and practical skill development.</p>
+  <ul>
+    <li><strong>First Year Foundation</strong>
+      <ul>
+        <li>Engineering Mathematics-I &amp; II</li>
+        <li>Fundamentals of Programming in C</li>
+        <li>Basic Electronics Engineering</li>
+      </ul>
+    </li>
+    <li><strong>Second Year Core</strong>
+      <ul>
+        <li>Introduction to Web Technologies (HTML, CSS, JS)</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Database Management Systems</li>
+      </ul>
+    </li>
+    <li><strong>Third Year Advanced</strong>
+      <ul>
+        <li>Full-Stack Web Development</li>
+        <li>Operating Systems &amp; Computer Networks</li>
+      </ul>
+    </li>
+  </ul>
+  <!-- Section with Tables -->
+  <h2 id="timetable">2. Weekly Laboratory Timetable</h2>
+  <p>Below is the scheduled timetable for practical lab sessions and lectures for the current semester.</p>
+  <table>
+    <tr>
+      <th>Day of Week</th>
+      <th>Course Code</th>
+      <th>Subject Name</th>
+      <th>Timing</th>
+      <th>Venue</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>IWT-201</td>
+      <td>Introduction to Web Technologies (Lecture)</td>
+      <td>09:30 AM - 10:30 AM</td>
+      <td>Lecture Hall 3</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>IWT-201L</td>
+      <td>Web Technologies Practical Lab</td>
+      <td>11:00 AM - 01:00 PM</td>
+      <td>Computer Lab 2</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>DBMS-202L</td>
+      <td>Database Management Systems Lab</td>
+      <td>02:00 PM - 04:00 PM</td>
+      <td>Computer Lab 1</td>
+    </tr>
+  </table>
+  <!-- Section with Ordered Lists -->
+  <h2 id="structure">3. Guidelines for Practical Evaluation</h2>
+  <ol>
+    <li>Students must maintain an updated and verified practical file.</li>
+    <li>All source codes must be properly indented and documented.</li>
+    <li>Submissions must be completed within the stipulated deadlines.</li>
+  </ol>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 33-34: CSS Transforms, Transitions & Animations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            background-color: #f4f6f8;
+            color: #222;
+            text-align: center;
+        }
+        /* Keyframe Animation for Banner */
+        @keyframes slideFadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes pulseBadge {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.08);
+            }
+        }
+        header {
+            background-color: #263238;
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            animation: slideFadeIn 1s ease-out;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #ff6f00;
+            color: #fff;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 8px;
+            animation: pulseBadge 2s infinite ease-in-out;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        /* Card with CSS Transitions & Transforms */
+        .card {
+            background: #ffffff;
+            width: 250px;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            background-color: #e3f2fd;
+        }
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 15px;
+            background-color: #1976d2;
+            color: #fff;
+            line-height: 70px;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: transform 0.5s ease;
+        }
+        .card:hover .icon-box {
+            transform: rotate(360deg);
+        }
+        /* Animated Button */
+        .action-btn {
+            padding: 12px 24px;
+            font-size: 1rem;
+            background-color: #1976d2;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        .action-btn:hover {
+            background-color: #0d47a1;
+            transform: scale(1.06);
+        }
+        .action-btn:active {
+            transform: scale(0.96);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TechFest 2026 Showcase</h1>
+        <p>CSS3 Transforms, Transitions, and Keyframe Animations</p>
+        <span class="badge">Registrations Open</span>
+    </header>
+
+    <div class="gallery">
+        <div class="card">
+            <div class="icon-box">AI</div>
+            <h3>AI &amp; Robotics</h3>
+            <p>Hover over this card to see translateY, scale, and 360-degree icon rotation.</p>
+        </div>
+        <div class="card">
+            <div class="icon-box">WEB</div>
+            <h3>Web Design</h3>
+            <p>Smooth CSS transitions enhance user feedback on interactive UI cards.</p>
+        </div>
+        <div class="card">
+            <div class="icon-box">APP</div>
+            <h3>App Dev</h3>
+            <p>Keyframe animations bring headers and status badges to life automatically.</p>
+        </div>
+    </div>
+
+    <button class="action-btn">Explore Events</button>
+</body>
+</html>

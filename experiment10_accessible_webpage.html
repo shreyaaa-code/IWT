@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Lab 19-20: Accessible Webpage Implementation</title>
+ <style>
+ body {
+ font-family: Arial, sans-serif;
+ margin: 30px;
+ background-color: #ffffff;
+ color: #000000;
+ }
+ header {
+ text-align: center;
+ border-bottom: 2px solid #000000;
+ padding-bottom: 10px;
+ margin-bottom: 20px;
+ }
+ nav {
+ text-align: center;
+ border-bottom: 1px solid #000000;
+ padding-bottom: 10px;
+ margin-bottom: 20px;
+ }
+ nav a {
+ color: #000000;
+ text-decoration: none;
+ margin: 0 15px;
+ font-weight: bold;
+ }
+ /* Focus styles for keyboard accessibility */
+ nav a:focus, button:focus, input:focus {
+ outline: 2px solid #000000;
+ }
+ h2 {
+ border-bottom: 1px solid #000000;
+ padding-bottom: 5px;
+ margin-top: 30px;
+ }
+ .form-row {
+ margin-bottom: 15px;
+ }
+ label {
+ display: block;
+ font-weight: bold;
+ margin-bottom: 5px;
+ }
+ input[type="text"], input[type="email"] {
+ width: 100%;
+ padding: 6px;
+ box-sizing: border-box;
+ border: 1px solid #000000;
+ }
+ button {
+ padding: 6px 15px;
+ cursor: pointer;
+ border: 1px solid #000000;
+ background-color: #f2f2f2;
+ font-weight: bold;
+ }
+ </style>
+</head>
+<body>
+ <header>
+ <h1>Accessible Student Portal</h1>
+ <p>Lab 19-20: Semantic Elements & Web Accessibility Features</p>
+ </header>
+ <nav aria-label="Primary Navigation">
+ <a href="#accessibility-info">About Accessibility</a>
+ <a href="#accessible-form">Accessible Form</a>
+ </nav>
+ <main>
+ <section id="accessibility-info">
+ <h2>1. Accessibility Features</h2>
+ <p>This page uses semantic HTML5 tags (`&lt;main&gt;`, `&lt;section&gt;`, `&lt;header&gt;`, `&lt;nav&gt;`), clear aria attributes, keyboard focus indicators, and descriptive alt text for images.</p>
+ 
+ <div style="margin-top: 15px;">
+ <img src="accessibility-badge.png" alt="Web Accessibility Compliance Badge" width="120" height="80" style="border: 1px solid #000000;">
+ </div>
+ </section>
+ <section id="accessible-form">
+ <h2>2. Accessible Form Controls</h2>
+ <form>
+ <div class="form-row">
+ <label for="username">Full Name:</label>
+ <input type="text" id="username" name="username" required aria-required="true" placeholder="Enter your name">
+ </div>
+ <div class="form-row">
+ <label for="useremail">Email Address:</label>
+ <input type="email" id="useremail" name="useremail" required aria-required="true" placeholder="name@example.com">
+ </div>
+ <button type="submit">Submit Securely</button>
+ </form>
+ </section>
+ </main>
+</body>
+</html>
